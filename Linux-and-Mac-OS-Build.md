@@ -9,7 +9,9 @@ The following dependencies have been tested on Ubuntu 16.04.
 
 # Setup
 
-The following setup can be included in `~/.bashrc` file to configure the Vulkan SDK in a terminal.
+The following setup can be included in the `~/.bashrc` file to configure the Vulkan SDK in a terminal.
+
+## Linux
 
 ```shell
 export VULKAN_SDK_ROOT=path_to_VulkanSDK_folder_with_all_versions
@@ -21,6 +23,20 @@ export VK_LAYER_PATH="$VULKAN_SDK/etc/explicit_layer.d"
 export VK_INSTANCE_LAYERS=VK_LAYER_LUNARG_standard_validation
 
 export LD_LIBRARY_PATH=$VULKAN_SDK/lib:$LD_LIBRARY_PATH
+export PATH=$VULKAN_SDK/bin:$PATH
+```
+
+## Mac OSX
+
+```shell
+export VULKAN_SDK_ROOT=path_to_VulkanSDK_folder_with_all_versions
+export VULKAN_SDK_VERSION=1.1.73.0
+export VULKAN_SDK_ARCH=macOS
+export VULKAN_SDK=${VULKAN_SDK_ROOT}/${VULKAN_SDK_VERSION}/${VULKAN_SDK_ARCH}
+
+export VK_ICD_FILENAMES=$VULKAN_SDK/etc/vulkan/icd.d/MoltenVK_icd.json
+export DYLD_LIBRARY_PATH=$VULKAN_SDK/lib:$DYLD_LIBRARY_PATH
+
 export PATH=$VULKAN_SDK/bin:$PATH
 ```
 
