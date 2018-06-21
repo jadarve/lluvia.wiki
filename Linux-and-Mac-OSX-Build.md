@@ -30,7 +30,7 @@ export PATH=$VULKAN_SDK/bin:$PATH
 
 ```shell
 export VULKAN_SDK_ROOT=path_to_VulkanSDK_folder_with_all_versions
-export VULKAN_SDK_VERSION=1.1.73.0
+export VULKAN_SDK_VERSION=vulkansdk-macos-1.1.73.0
 export VULKAN_SDK_ARCH=macOS
 export VULKAN_SDK=${VULKAN_SDK_ROOT}/${VULKAN_SDK_VERSION}/${VULKAN_SDK_ARCH}
 
