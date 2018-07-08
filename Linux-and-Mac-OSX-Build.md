@@ -60,8 +60,10 @@ The Python wrappers are provided to ease the prototyping of new algorithms.
 ## Dependencies
 
 * Python 2 or 3.
+* Setuptools.
 * Cython 0.28.3 or higher.
 * Numpy.
+* Pytest and imageio for testing.
 
 ## Build
 
@@ -70,6 +72,7 @@ Assuming you are at lluvia's root directory
 ```
 cd python
 CC=clang python setup.py build
+pytest
 ```
 
 This will compile the Python package and place it at `lluvia/build/python/lib.linux-x86_64-XXX` folder according to your architecture and Python version. You can include this folder in the `PYTHONPATH` environment variable in your `~/.bashrc` file as
