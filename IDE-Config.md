@@ -3,7 +3,7 @@
 ```
 mkdir lluvia_eclipse
 cd lluvia_eclipse
-cmake -G"Eclipse CDT4 - Unix Makefiles" -D CMAKE_BUILD_TYPE=Debug ../lluvia
+cmake -G"Eclipse CDT4 - Unix Makefiles" -DCMAKE_BUILD_TYPE=Debug -DCMAKE_CXX_COMPILER_ARG1=-std=c++14 ../lluvia
 ```
 
 # Create SublimeText project
