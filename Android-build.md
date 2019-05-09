@@ -19,9 +19,9 @@ sudo cp $VULKAN_SDK/include/vulkan/vulkan.hpp \
 
 # Compilation
 
-The utility script `scripts/build_android` can be used to compile lluvia for the different supported ABIs:
+The utility script `tools/ll-build-android` can be used to compile lluvia for the different supported ABIs:
 ```
-scripts/ll-build-android --type release build_android
+tools/ll-build-android --type release build_android
 ```
 This will create a folder `build_android/release` containing the compiled static libraries for `arm64-v8a`, `armeabi-v7a`, `x86` and `x86_64` ABIs.
 
@@ -41,4 +41,4 @@ target_link_libraries( # Specifies the target library.
         <path_to_lluvia>/build_android/release/${ANDROID_ABI}/lib/liblluvia-core.a
         vulkan)
 ```
-If you compiled lluvia as `scripts/ll-build-android --type debug build_android`, you need to change the path in `target_link_libraries` accordingly.
+If you compiled lluvia as Debug `tools/ll-build-android --type debug build_android`, you need to change the path in `target_link_libraries` accordingly.
