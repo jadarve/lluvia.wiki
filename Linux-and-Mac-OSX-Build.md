@@ -48,7 +48,9 @@ You can verify if the Vulkan SDK is configured properly by running `vulkaninfo` 
 git clone https://github.com/jadarve/lluvia.git
 mkdir lluvia
 cd lluvia
-cmake ..
+cmake -DCMAKE_SYSTEM_NAME=Linux \
+      -DCMAKE_CXX_COMPILER=clang++ \
+      ..
 make -j
 make test
 ```
