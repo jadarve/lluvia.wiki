@@ -27,14 +27,19 @@ Create a `lluvia.sublime-project` file and copy-paste the following code
     ],
     "settings" : {
         "ecc_common_flags": [
-            "-std=c++14",
+            "-DCMAKE_CXX_COMPILER=clang++",
+            "-DCMAKE_SYSTEM_NAME=Linux",
+            "-std=c++17",
             "-I$project_base_path/core/include/",
-            "-I<COMPLETE_PATH_TO_VULKAN_SDK>/include/"
+            "-I$project_base_path/thirdparty/",
+            "-I$project_base_path/thirdparty/sol/",
+            "-I$project_base_path/thirdparty/lua-5.3.5/",
+            "-I<PATH_TO_VULKAN_SDK>/include/"
         ],
         "use_libclang": true,
         "show_type_info": false,
         // "easy_clang_complete_verbose": true,
-        "cpp_flags" : [ "-std=c++14" ],
+        "cpp_flags" : [ "-std=c++17" ],
         "flags_sources": [
             {
                "file": "./CMakeLists.txt",
